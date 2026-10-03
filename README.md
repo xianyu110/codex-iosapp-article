@@ -12,7 +12,7 @@ https://codex2.chatgpt-plus.top/login
 
 **购买入口**
 
-[Codex&GPTimage2 套餐](https://maynorai.jichiyun.sbs/buy/30)
+[Codex&GPTimage2 套餐](https://momoai.czvip.cn/products/m13)
 
 **飞书教程**
 
@@ -597,7 +597,7 @@ https://codex2.chatgpt-plus.top/login
 
 **购买入口**
 
-[Codex&GPTimage2 套餐](https://maynorai.jichiyun.sbs/buy/30)
+[Codex&GPTimage2 套餐](https://momoai.czvip.cn/products/m13)
 
 **飞书教程**
 
